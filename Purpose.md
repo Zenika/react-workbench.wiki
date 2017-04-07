@@ -19,7 +19,7 @@ The component to test is not modified, the project where the component is is not
 
 ### How
 The project is divided into differents layers :
- 1. An AST parsing gets the component propTypes
+ 1. An AST parsing gets the component propTypes or https://github.com/kadirahq/babel-plugin-react-docgen
  2. `hoc-dat-gui` wrap the component to print a dat-gui to modify propTypes (that were get by step 1)
  3. A react(-redux) based application is created
  4. the component to test is imported into the base application (step 3.)
