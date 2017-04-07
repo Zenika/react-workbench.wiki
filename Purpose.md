@@ -2,6 +2,11 @@ Discussion thread : https://github.com/Zenika/react-workbench/issues/1
 
 ---
 
+### Links
+ - https://github.com/unindented/react-workbench
+
+---
+
 This is the first issue that describe the purpose of this project.
 Each idea should have is own issue.
 
