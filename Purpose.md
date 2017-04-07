@@ -4,6 +4,8 @@ Discussion thread : https://github.com/Zenika/react-workbench/issues/1
 
 ### Links
  - https://github.com/unindented/react-workbench
+ - Meta data of the component (proptypes) can be extracted with :
+https://github.com/reactjs/react-docgen
 
 ---
 
